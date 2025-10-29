@@ -6,7 +6,7 @@ set -euo pipefail
 PROCESS_NAME="test"
 STATE_FILE="/var/run/${PROCESS_NAME}_last_pid"
 LOGFILE="/var/log/monitoring.log"
-MONITORING_URL="https://test.com/monitoring/test/api  "
+MONITORING_URL="https://test.com/monitoring/test/api"
 PID=$(pgrep -x "$PROCESS_NAME" || true)
 
 # Functions
